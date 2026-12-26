@@ -14,7 +14,7 @@ A responsive, browser-based income and expense tracker built with HTML5, CSS3, a
 - Responsive layout for mobile, tablet, and desktop
 
 ## Live Demo
-[Add your GitHub Pages link here after deploying]
+https://janakisubramaniam.github.io/expense-tracker/
 
 ## Tech Stack
 - HTML5 (semantic tags & accessible labels)
@@ -22,4 +22,4 @@ A responsive, browser-based income and expense tracker built with HTML5, CSS3, a
 - Vanilla JavaScript (ES6+)
 
 ## AI Usage Disclosure
-Used AI assistance for structuring the JavaScript validation logic, `localStorage` persistence pattern, and README template. All code was reviewed, customized, and tested personally.SS
+Used AI assistance for structuring the JavaScript validation logic, `localStorage` persistence pattern, and README template. All code was reviewed, customized, and tested personally.
